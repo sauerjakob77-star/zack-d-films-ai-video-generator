@@ -1,0 +1,150 @@
+{
+  "project_name": "kaugummi_schlucken",
+  "topic": "Was passiert, wenn du einen Kaugummi schluckst?",
+  "language": "de",
+  "aspect_ratio": "9:16",
+  "style_preset": "zackd_3d_stylized",
+  "narrator_voice": "cloned_user_voice",
+  "character_sheets_required": [
+    "boy_turnaround",
+    "pink_gum_ball_turnaround",
+    "digestive_tract_cross_section_turnaround"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_1",
+      "hook": true,
+      "narration": "Hast du schon mal aus Versehen einen Kaugummi geschluckt? Angeblich bleibt er dann sieben Jahre in deinem Magen kleben.",
+      "title_de": "Der 7-Jahres-Mythos",
+      "title_en": "The 7-Year Myth",
+      "shots": [
+        {
+          "shot_id": "beat_1_a",
+          "type": "wide",
+          "duration_sec": 3.0,
+          "scene_description": "Stylized 3D boy chewing pink bubble gum, eyes suddenly wide in shock as he gulps it down by accident, bright pastel bedroom, wide shot.",
+          "camera_move": "push_in",
+          "character_refs": ["boy_turnaround", "pink_gum_ball_turnaround"],
+          "zoom_impact": false
+        },
+        {
+          "shot_id": "beat_1_b",
+          "type": "macro_cross_section",
+          "duration_sec": 3.0,
+          "scene_description": "Cutaway 3D cross-section of the stomach with the pink gum ball stuck to the stomach wall, a glowing calendar counter ticking up to '7 YEARS' beside it.",
+          "camera_move": "static",
+          "character_refs": ["digestive_tract_cross_section_turnaround", "pink_gum_ball_turnaround"],
+          "zoom_impact": true
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_2",
+      "hook": false,
+      "narration": "Sobald du schluckst, drücken die Muskeln deiner Speiseröhre den Kaugummi in Wellen nach unten. Doch was passiert im Magen?",
+      "title_de": "Die Speiseröhre",
+      "title_en": "Down the Esophagus",
+      "shots": [
+        {
+          "shot_id": "beat_2_a",
+          "type": "macro_cross_section",
+          "duration_sec": 3.0,
+          "scene_description": "Side cross-section of the boy's throat and esophagus, the pink gum ball sliding downward, rhythmic muscle rings squeezing behind it (peristalsis).",
+          "camera_move": "tilt_down",
+          "character_refs": ["boy_turnaround", "digestive_tract_cross_section_turnaround", "pink_gum_ball_turnaround"],
+          "zoom_impact": false
+        },
+        {
+          "shot_id": "beat_2_b",
+          "type": "detail",
+          "duration_sec": 3.0,
+          "scene_description": "Gum ball dropping through the stomach entrance and splashing into a pool of bubbling green stomach acid inside a cutaway stomach.",
+          "camera_move": "push_in",
+          "character_refs": ["digestive_tract_cross_section_turnaround", "pink_gum_ball_turnaround"],
+          "zoom_impact": true
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_3",
+      "hook": false,
+      "narration": "Hier wartet Magensäure, die so stark ist, dass sie Fleisch zersetzt. Zucker und Aroma lösen sich sofort auf, aber die Kaugummimasse bleibt einfach ganz.",
+      "title_de": "Säure gegen Gummi",
+      "title_en": "Acid vs. Gum",
+      "shots": [
+        {
+          "shot_id": "beat_3_a",
+          "type": "macro",
+          "duration_sec": 3.0,
+          "scene_description": "Macro 3D view inside the stomach, acid swirling around the gum ball, tiny glowing sugar and flavor particles peeling off and dissolving away.",
+          "camera_move": "pan_right",
+          "character_refs": ["digestive_tract_cross_section_turnaround", "pink_gum_ball_turnaround"],
+          "zoom_impact": false
+        },
+        {
+          "shot_id": "beat_3_b",
+          "type": "detail",
+          "duration_sec": 3.0,
+          "scene_description": "Extreme close-up of the rubbery pink gum base, acid droplets beading and bouncing off its intact glossy surface, molecular polymer chains faintly visible inside.",
+          "camera_move": "static",
+          "character_refs": ["pink_gum_ball_turnaround"],
+          "zoom_impact": true
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_4",
+      "hook": false,
+      "narration": "Also bleibt er doch stecken? Nein! Dein Körper behandelt ihn wie alles Unverdauliche, zum Beispiel Maiskörner, und schiebt ihn einfach weiter in den Darm.",
+      "title_de": "Ab in den Darm",
+      "title_en": "Into the Intestine",
+      "shots": [
+        {
+          "shot_id": "beat_4_a",
+          "type": "macro_cross_section",
+          "duration_sec": 3.0,
+          "scene_description": "Stomach muscles contracting in a strong wave, pushing the gum ball together with a few yellow corn kernels through the stomach exit into the small intestine.",
+          "camera_move": "pan_left",
+          "character_refs": ["digestive_tract_cross_section_turnaround", "pink_gum_ball_turnaround"],
+          "zoom_impact": false
+        },
+        {
+          "shot_id": "beat_4_b",
+          "type": "wide",
+          "duration_sec": 3.0,
+          "scene_description": "Transparent 3D x-ray view of the boy's torso, the pink gum ball travelling along the winding glowing intestines.",
+          "camera_move": "tilt_down",
+          "character_refs": ["boy_turnaround", "digestive_tract_cross_section_turnaround", "pink_gum_ball_turnaround"],
+          "zoom_impact": false
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_5",
+      "hook": false,
+      "narration": "Nach nur ein bis drei Tagen verlässt er deinen Körper ganz normal auf der Toilette. Gefährlich wird es nur, wenn man ständig sehr viele Kaugummis schluckt. Dann können sie im Darm zu einem Klumpen verkleben.",
+      "title_de": "Die Auflösung",
+      "title_en": "The Resolution",
+      "shots": [
+        {
+          "shot_id": "beat_5_a",
+          "type": "wide",
+          "duration_sec": 3.0,
+          "scene_description": "Stylized 3D boy walking happily out of a bathroom, giving a thumbs up, a small calendar beside him showing '1-3 DAYS', bright cheerful lighting.",
+          "camera_move": "pull_out",
+          "character_refs": ["boy_turnaround"],
+          "zoom_impact": false
+        },
+        {
+          "shot_id": "beat_5_b",
+          "type": "macro_cross_section",
+          "duration_sec": 3.0,
+          "scene_description": "Warning shot: cutaway of the intestine with many pink gum balls clumped together into one large sticky mass blocking the tube, red warning glow.",
+          "camera_move": "push_in",
+          "character_refs": ["digestive_tract_cross_section_turnaround", "pink_gum_ball_turnaround"],
+          "zoom_impact": true
+        }
+      ]
+    }
+  ]
+}
